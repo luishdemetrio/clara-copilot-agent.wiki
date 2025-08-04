@@ -25,6 +25,10 @@ Managing M365 Copilot licenses across large organizations can be complex and tim
 
 ![](images/clara_overview.png)
 
+![](images/clara%20Copilot%20Agent.mp4)
+
+
+
 ## ✨ Key Features
 
 ### 🔍 **Usage Analytics & Reporting**
