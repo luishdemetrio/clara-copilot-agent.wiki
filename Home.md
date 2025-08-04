@@ -25,7 +25,12 @@ Managing M365 Copilot licenses across large organizations can be complex and tim
 
 ![](images/clara_overview.png)
 
-![](images/Clara%20Copilot%20Agent.mp4)
+
+<video width="640" height="360" controls>
+  <source src="https://github.com/luishdemetrio/clara-copilot-agent/blob/main/images/Clara%20Copilot%20Agent.mp4" />
+</video>
+
+
 
 
 
