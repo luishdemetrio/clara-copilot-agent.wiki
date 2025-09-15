@@ -1,0 +1,25 @@
+  
+# 👧 CLARA -Copilot License Assignment & Report Agent
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Platform](https://img.shields.io/badge/Platform-Microsoft%20Copilot%20Studio-blue)](https://copilotstudio.microsoft.com/)
+[![.NET](https://img.shields.io/badge/.NET-REST%20API-purple)](https://dotnet.microsoft.com/)
+
+| [Documentation](https://github.com/luishdemetrio/clara-copilot-agent) |  [1. Azure Application Registration guide ](https://github.com/luishdemetrio/clara-copilot-agent/wiki/1.-Azure-Application-Registration-guide)  | [2. Azure REST API](https://github.com/luishdemetrio/clara-copilot-agent/wiki/2.-Azure-REST-API) |[3. SharePoint M365 Copilot Wait List](https://github.com/luishdemetrio/clara-copilot-agent/wiki/3.-Create-the-Required-SharePoint-Lists) |[4. Import CLARA to Copilot Studio](https://github.com/luishdemetrio/clara-copilot-agent/wiki/4.-Importing-CLARA-Agent-into-Copilot-Studio) | [(Opcional) Local Deployment guide ](https://github.com/luishdemetrio/clara-copilot-agent/wiki/Local-Deployment)
+| ---- | ---- | ---- |  ---- | ---- | ---- |  
+
+## 💡 Usage Examples
+
+<img width="1417" height="737" alt="licenses overview" src="https://github.com/user-attachments/assets/75208225-275b-4841-ac86-01921950fb51" />
+
+
+<img width="1447" height="853" alt="waitlist" src="https://github.com/user-attachments/assets/7e5a71d0-cfab-42bd-8f23-6a5742aa59d2" />
+
+
+<img width="1392" height="777" alt="unactive users" src="https://github.com/user-attachments/assets/91d385da-fd1d-411c-a6b9-e28c9cef14a9" />
+
+<img width="655" height="515" alt="reassign licenses" src="https://github.com/user-attachments/assets/b01b0640-b0ff-45b5-a247-d9cc414a3f3d" />
+
+
+<img width="2249" height="1567" alt="flow" src="https://github.com/user-attachments/assets/7af3edac-39d4-450c-8b17-3994aa8fcdf0" />
+
