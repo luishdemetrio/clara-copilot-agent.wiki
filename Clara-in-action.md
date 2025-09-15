@@ -10,16 +10,16 @@
 
 ## 💡 Usage Examples
 
-<img width="1417" height="737" alt="licenses overview" src="https://github.com/user-attachments/assets/75208225-275b-4841-ac86-01921950fb51" />
+<img  alt="licenses overview" src="https://github.com/user-attachments/assets/75208225-275b-4841-ac86-01921950fb51" />
 
 
-<img width="1447" height="853" alt="waitlist" src="https://github.com/user-attachments/assets/7e5a71d0-cfab-42bd-8f23-6a5742aa59d2" />
+<img  alt="waitlist" src="https://github.com/user-attachments/assets/7e5a71d0-cfab-42bd-8f23-6a5742aa59d2" />
 
 
-<img width="1392" height="777" alt="unactive users" src="https://github.com/user-attachments/assets/91d385da-fd1d-411c-a6b9-e28c9cef14a9" />
+<img  alt="unactive users" src="https://github.com/user-attachments/assets/91d385da-fd1d-411c-a6b9-e28c9cef14a9" />
 
-<img width="655" height="515" alt="reassign licenses" src="https://github.com/user-attachments/assets/b01b0640-b0ff-45b5-a247-d9cc414a3f3d" />
+<img  alt="reassign licenses" src="https://github.com/user-attachments/assets/b01b0640-b0ff-45b5-a247-d9cc414a3f3d" />
 
 
-<img width="2249" height="1567" alt="flow" src="https://github.com/user-attachments/assets/7af3edac-39d4-450c-8b17-3994aa8fcdf0" />
+<img  alt="flow" src="https://github.com/user-attachments/assets/7af3edac-39d4-450c-8b17-3994aa8fcdf0" />
 
