@@ -66,7 +66,7 @@ Managing M365 Copilot licenses across large organizations can be complex and tim
 
 ```mermaid
 graph TB
-    A[Clara Agent] --> B[.NET REST APIs]
+    A[Clara Agent] --> B[Microsoft Graph APIs]
     A --> C[SharePoint Lists]
     A --> D[Power Automate]
     
