@@ -10,7 +10,7 @@ Welcome to the clara-copilot-agent wiki!
 
 ![](images/Clara.png)
 
-| [Documentation](https://github.com/luishdemetrio/clara-copilot-agent) |  [1. SharePoint M365 Copilot Wait List](https://github.com/luishdemetrio/clara-copilot-agent/wiki/3.-Create-the-Required-SharePoint-Lists) | [2. Import CLARA to Copilot Studio](https://github.com/luishdemetrio/clara-copilot-agent/wiki/4.-Importing-CLARA-Agent-into-Copilot-Studio) |[3. Azure App Registration](https://github.com/luishdemetrio/clara-copilot-agent/wiki/1.-Azure-Application-Registration-guide) |  [4. Configure Clara Custom Connector](https://github.com/luishdemetrio/clara-copilot-agent/wiki/4.-Clara-Custom-Connector)
+| [Documentation](https://github.com/luishdemetrio/clara-copilot-agent) |  [1. SharePoint M365 Copilot Wait List](https://github.com/luishdemetrio/clara-copilot-agent/wiki/1.-Create-the-Required-SharePoint-Lists) | [2. Import CLARA to Copilot Studio](https://github.com/luishdemetrio/clara-copilot-agent/wiki/2.-Importing-CLARA-Agent-into-Copilot-Studio) |[3. Azure App Registration](https://github.com/luishdemetrio/clara-copilot-agent/wiki/3.-Azure-Application-Registration-guide) |  [4. Configure Clara Custom Connector](https://github.com/luishdemetrio/clara-copilot-agent/wiki/4.-Clara-Custom-Connector)
 |---------------|--------|------|---------|---------|
 
 
