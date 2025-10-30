@@ -5,8 +5,8 @@
 [![Platform](https://img.shields.io/badge/Platform-Microsoft%20Copilot%20Studio-blue)](https://copilotstudio.microsoft.com/)
 [![.NET](https://img.shields.io/badge/.NET-REST%20API-purple)](https://dotnet.microsoft.com/)
 
-| [Documentation](https://github.com/luishdemetrio/clara-copilot-agent) |  [1. Azure Application Registration guide ](https://github.com/luishdemetrio/clara-copilot-agent/wiki/1.-Azure-Application-Registration-guide)  | [2. Azure REST API](https://github.com/luishdemetrio/clara-copilot-agent/wiki/2.-Azure-REST-API) |[3. SharePoint M365 Copilot Wait List](https://github.com/luishdemetrio/clara-copilot-agent/wiki/3.-Create-the-Required-SharePoint-Lists) |[4. Import CLARA to Copilot Studio](https://github.com/luishdemetrio/clara-copilot-agent/wiki/4.-Importing-CLARA-Agent-into-Copilot-Studio) | [(Opcional) Local Deployment guide ](https://github.com/luishdemetrio/clara-copilot-agent/wiki/Local-Deployment)
-| ---- | ---- | ---- |  ---- | ---- | ---- |  
+| [Documentation](https://github.com/luishdemetrio/clara-copilot-agent) |  [1. Create Required Resources](https://github.com/luishdemetrio/clara-copilot-agent/wiki/1.-Create-the-Required-SharePoint-Lists) | [2. Import CLARA to Copilot Studio](https://github.com/luishdemetrio/clara-copilot-agent/wiki/2.-Importing-CLARA-Agent-into-Copilot-Studio) |[3. Azure App Registration](https://github.com/luishdemetrio/clara-copilot-agent/wiki/3.-Azure-Application-Registration-guide) |  [4. Configure Clara Custom Connector](https://github.com/luishdemetrio/clara-copilot-agent/wiki/4.-Clara-Custom-Connector) | [5. Configure Clara on Copilot Studio](https://github.com/luishdemetrio/clara-copilot-agent/wiki/5.-Configure-Clara-Copilot-Studio)
+|---------------|--------|------|---------|---------|---------|
 
 ## 💡 Usage Examples
 
