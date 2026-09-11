@@ -7,7 +7,7 @@
 
 **CLARA** is an AI agent built on Microsoft Copilot Studio that turns M365 Copilot license management from a spreadsheet exercise into a conversation. It monitors usage, surfaces idle licenses, manages a waitlist, reassigns seats with human approval, and keeps users informed — so every purchased seat is actually producing value.
 
-| [Documentation](https://github.com/luishdemetrio/clara-copilot-agent) | [1. Create Required Resources](https://github.com/luishdemetrio/clara-copilot-agent/wiki/1.-Create-the-Required-SharePoint-Lists) | [2. Import CLARA to Copilot Studio](https://github.com/luishdemetrio/clara-copilot-agent/wiki/2.-Importing-CLARA-Agent-into-Copilot-Studio) | [3. Azure App Registration](https://github.com/luishdemetrio/clara-copilot-agent/wiki/3.-Azure-Application-Registration-guide) | [4. Configure Clara Custom Connector](https://github.com/luishdemetrio/clara-copilot-agent/wiki/4.-Clara-Custom-Connector) | [5. Configure Clara on Copilot Studio](https://github.com/luishdemetrio/clara-copilot-agent/wiki/5.-Configure-Clara-Copilot-Studio) |
+| [Documentation](https://github.com/luishdemetrio/clara-copilot-agent) |  [1. Import CLARA to Copilot Studio](https://github.com/luishdemetrio/clara-copilot-agent/wiki/2.-Importing-CLARA-Agent-into-Copilot-Studio) | [2. Azure App Registration](https://github.com/luishdemetrio/clara-copilot-agent/wiki/3.-Azure-Application-Registration-guide) | [3. Configure Clara Custom Connector](https://github.com/luishdemetrio/clara-copilot-agent/wiki/4.-Clara-Custom-Connector) | [4. Configure Clara on Copilot Studio](https://github.com/luishdemetrio/clara-copilot-agent/wiki/5.-Configure-Clara-Copilot-Studio) |[5. Optional  Resources](https://github.com/luishdemetrio/clara-copilot-agent/wiki/1.-Create-the-Required-SharePoint-Lists) |
 |---|---|---|---|---|---|
 
 ![](images/Clara.png)
@@ -166,7 +166,8 @@ Granted as **application permissions** on the app registration, with admin conse
 | `Organization.Read.All` | `subscribedSkus` — tenant license inventory |
 | `User.ReadWrite.All` | Direct license assignment / removal |
 | `GroupMember.ReadWrite.All` | Group-based license assignment |
-| `Directory.Read.All` | Directory lookups |
+| `LicenseAssignment.Read.All` | Reading license assignments on users and groups
+ |
 
 Plus, in Power Platform: SharePoint site access for the waitlist, Dataverse table privileges for the CLARA tables, and a shared connection for the custom connector.
 
